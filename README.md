@@ -54,7 +54,7 @@ Klassdiagram: [klassdiagram.svg](klassdiagram.svg)
 |---|---|
 | Lara Berg | Tillval 1: Kortgrafik i konsolen (`CardRenderer`, `PrintCardsSideBySide` i `ConsoleUi`) |
 
-Projektet är byggt individuellt (godkänt av läraren): Lara har skrivit både grundspelet och tillvalet.
+Jag har byggt projektet individuellt : Jag har skrivit både grundspelet och tillvalet.
 
 ## Kända brister
 
