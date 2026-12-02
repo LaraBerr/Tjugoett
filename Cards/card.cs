@@ -15,7 +15,7 @@ public class Card
     }
 
     // Returnerar kortets grundvärde där ess räknas som 11 och klädda kort som 10
-    // Detta används för att beräkna handens totala poängvärde i Hand-klassen gl< v 
+    // Detta används för att beräkna handens totala poängvärde i Hand-klassen
     public int GetBaseValue()
     {
         return Rank switch

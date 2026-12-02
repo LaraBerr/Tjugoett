@@ -5,7 +5,7 @@ namespace Tjugoett;
 public class CardRenderer
 {
     // Ritar framsidan av ett spelkort med ram, valör i två hörn och färgsymbol i mitten
-    // Valören representeras med siffror för kort 2-10 och med Unicode-schackglyfer för klädda kort (knekt, dam, kung) samt ess 7
+    // Valören representeras med siffror för kort 2-10 och med Unicode-schackglyfer för klädda kort (knekt, dam, kung) och med "A" för ess
     public string[] RenderCard(Card card)
     {
         string rankText = GetRankSymbol(card.Rank);
